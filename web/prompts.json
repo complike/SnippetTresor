@@ -922,5 +922,40 @@
     "quelle" : "Projekt-Scan",
     "text" : "xcodegen generate",
     "title" : "Xcode – Projekt generieren"
+  },
+  {
+    "category" : "Shell",
+    "id" : "D902E9C2-69FF-44F0-80FE-8DA861AF6D56",
+    "quelle" : "Projekt-Scan",
+    "text" : "cat <<'EOF' > probe.txt",
+    "title" : "cat – Datei anzeigen"
+  },
+  {
+    "category" : "Python",
+    "id" : "D6249FFC-846A-473E-AFCD-EB587D2FEB56",
+    "quelle" : "Projekt-Scan",
+    "text" : "python3 app.py &",
+    "title" : "Python – Skript ausführen"
+  },
+  {
+    "category" : "Python",
+    "id" : "7E2DCAF5-4C97-4E45-BD62-7AAD02632E17",
+    "quelle" : "Projekt-Scan",
+    "text" : "python3 app.py",
+    "title" : "Python – Skript ausführen"
+  },
+  {
+    "category" : "Python",
+    "id" : "5F36A576-4DD2-40BB-A2DF-D0E84BA0A3AC",
+    "quelle" : "Projekt-Scan",
+    "text" : "python3 -m py_compile app.py tests\/test_app.py",
+    "title" : "Python – Modul py_compile ausführen"
+  },
+  {
+    "category" : "Node.js",
+    "id" : "706AF3C8-1F9C-4992-BE83-69500164FB8E",
+    "quelle" : "Projekt-Scan",
+    "text" : "node --check static\/app.js",
+    "title" : "node – Skript ausführen"
   }
 ]
